@@ -1,19 +1,22 @@
 # Titanic Survival Prediction
 
-Machine learning classification project predicting passenger survival on Titanic dataset.
+A supervised machine learning project that explores passenger data from the Titanic dataset and predicts survival using a classification model. It demonstrates a practical workflow from data preprocessing to model evaluation.
 
-## Steps Performed
+## What the project covers
 - Data cleaning and preprocessing
-- Feature engineering
+- Feature preparation for classification
 - Logistic Regression model training
-- Model evaluation using accuracy and confusion matrix
+- Evaluation with accuracy and a confusion matrix
 
-## Tools Used
+## Tech stack
 - Python
 - Pandas
 - Scikit-learn
 - Matplotlib
 - Seaborn
 
-## Model Performance
-Accuracy: ~80%
+## Model performance
+The existing project notes report approximately 80% accuracy. Actual results can vary with the data split and preprocessing choices.
+
+## Getting started
+Install the required dependencies, then run the notebook or Python script provided in the repository.
